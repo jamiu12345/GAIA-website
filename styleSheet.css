@@ -1,0 +1,192 @@
+      /* CSS HEX
+--midnight-green: #004e64ff; 
+--pacific-cyan: #00a5cfff; 
+--aquamarine: #9fffcbff;
+ --persian-green: #25a18eff;
+ --light-green: #7ae582ff; */ 
+h1{
+	color:#25a18eff;
+	font-size:22px;
+}
+.bgp-plat{
+	background-color:#9fffcbff;
+	padding : 50px;
+
+}
+
+}
+p,li, table,form {
+	color:#9fffcbff;
+
+}
+.button{
+	
+	background-color:#7ae582ff;
+	padding:10px;
+}
+.contact-form{
+
+	box-sizing: border-box;
+	margin-right:1500px;
+}
+.ai{
+	margin-left:600px;
+}
+.save{
+	margin-left:500px;
+	margin-right:100px;
+}
+.ban{
+padding-bottom:150px;
+padding-top:150px;
+font-size:50px;
+}
+.mp{
+	background-image: url('pictures/mountain.jpg');
+	background-position:center;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+.dp{
+	background-image: url('pictures/desert.jpg');
+	background-position:center;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+.sp{
+	background-image: url('pictures/jellyfish.jpg');
+	background-position:center;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+.fp{
+	background-image: url('pictures/forest.jpg');
+	background-position:center;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+.cp{
+	background-image: url('pictures/contact.jpg');
+	background-position:bottom;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+.ap{
+	background-image: url('pictures/dog.png');
+	background-position:center;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+.hp{
+	background-image: url('pictures/rainforest.jpg');
+	background-position:center;
+	height:400px;
+	width:100%;
+	text-align:center;
+}
+nav{
+background-color: #004e64ff; /*background colour of your choice*/
+ border: 1px solid #dedede; /*border around the nav menu*/
+ color#00a5cfff;; /*font colour*/
+  display: block; 
+overflow: hidden;
+width:100%;
+}
+nav ul li {
+display: inline-block;
+List-style type: none;
+}
+nav ul li a {
+color:#000;
+display.block;
+line-height:56px;
+text-decoration:none;
+padding:10px;
+}
+nav ul li :hover{
+	background-color:#25a18eff;
+}
+nav ul li :hover a{
+	color:red
+}
+footer {
+	background-color:#004e64ff;
+	color:;
+	text-align: center;
+	padding: 3ps;
+}
+/*tells the browser to account for any border and padding in */
+/*the values you specify for an element's width and height*/
+* {
+  box-sizing: border-box;
+}
+ 
+/* Create four equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 25%;
+  padding: 20px;
+}.column1{
+  float: left;
+  width: 33%;
+  padding: 20px;
+  min-height:400px;
+}.column2{
+  float: left;
+  width: 50%;
+  padding: 20px;
+  min-height:400px;
+}
+ 
+/* Clear floats after the columns If an element is taller than the */
+/*element containing it, and it is floated, it will overflow outside of its container.*/
+.row:after {
+  content: "";
+  display: table;
+  clear: both; 
+}
+ 
+/*THIS IS STYLE FOR TABLEY*/
+
+ 
+@media screen and (max-width: 992px){
+.bgp-plat{
+	background-color:rgba(219,226,230,0.5);
+}
+h1{
+    color:#fff;
+}
+  .column {
+    width: 50%;
+  }
+  p,li, table,form {
+	color:#1c2321;
+
+}
+}	
+ 
+	
+ 
+ 
+@media screen and (max-width: 600px){
+.bgp-plat{
+	background-color:rgba(219,226,230,0.2);
+}
+h1{
+    color:fff;
+}
+.column {
+    width: 100%;
+  }
+    p,li, table,form {
+	color:#1c2321;
+
+}
+}
+  
