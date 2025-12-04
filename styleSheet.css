@@ -91,9 +91,9 @@ font-size:50px;
 	text-align:center;
 }
 nav{
-background-color: #004e64ff; /*background colour of your choice*/
+background-color:#25a18eff;; /*background colour of your choice*/
  border: 1px solid #dedede; /*border around the nav menu*/
- color#00a5cfff;; /*font colour*/
+ color:#00a5cfff; /*font colour*/
   display: block; 
 overflow: hidden;
 width:100%;
@@ -116,7 +116,7 @@ nav ul li :hover a{
 	color:red
 }
 footer {
-	background-color:#004e64ff;
+	background-color:#25a18eff;;
 	color:;
 	text-align: center;
 	padding: 3ps;
@@ -156,9 +156,7 @@ footer {
 
  
 @media screen and (max-width: 992px){
-.bgp-plat{
-	background-color:rgba(219,226,230,0.5);
-}
+
 h1{
     color:#fff;
 }
@@ -175,9 +173,7 @@ h1{
  
  
 @media screen and (max-width: 600px){
-.bgp-plat{
-	background-color:rgba(219,226,230,0.2);
-}
+
 h1{
     color:fff;
 }
